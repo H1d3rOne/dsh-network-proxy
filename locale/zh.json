@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "title": "网络代理",
+    "description": "为 DeepSeek Harness 的 HTTP 请求配置自定义代理，并可选择环境跟随或直连模式。",
+    "detail": "docs/DETAIL.md"
+  },
+  "networkProxy": {
+    "description": "配置 DSH 的网络代理与直连例外。",
+    "mode": "代理模式",
+    "environment": "跟随 DSH 启动环境",
+    "custom": "手动配置代理",
+    "off": "关闭代理",
+    "httpProxy": "HTTP 代理",
+    "httpsProxy": "HTTPS 代理",
+    "allProxy": "通用代理（备用）",
+    "noProxy": "绕过代理的主机",
+    "httpPlaceholder": "http://127.0.0.1:7890",
+    "httpsPlaceholder": "http://127.0.0.1:7890",
+    "allPlaceholder": "留空则不使用备用代理",
+    "noPlaceholder": "localhost,127.0.0.1,.example.com",
+    "hint": "自定义代理支持 http:// 或 https:// 地址；本机回环地址始终直连。",
+    "save": "保存并应用",
+    "saving": "保存中…",
+    "saved": "已保存，代理配置正在应用。",
+    "saveError": "保存失败",
+    "summary": "设置 DSH 的网络代理和直连例外。"
+  }
+}

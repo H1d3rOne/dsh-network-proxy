@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "title": "Network proxy",
+    "description": "Configure custom proxy routing for DeepSeek Harness HTTP requests; environment and direct modes are also available.",
+    "detail": "docs/DETAIL.md"
+  },
+  "networkProxy": {
+    "description": "Configure network proxy and direct-connect exceptions for DSH.",
+    "mode": "Proxy mode",
+    "environment": "Follow DSH launch environment",
+    "custom": "Configure proxy manually",
+    "off": "Proxy off",
+    "httpProxy": "HTTP proxy",
+    "httpsProxy": "HTTPS proxy",
+    "allProxy": "Fallback proxy",
+    "noProxy": "Hosts that bypass the proxy",
+    "httpPlaceholder": "http://127.0.0.1:7890",
+    "httpsPlaceholder": "http://127.0.0.1:7890",
+    "allPlaceholder": "Leave blank to skip fallback",
+    "noPlaceholder": "localhost,127.0.0.1,.example.com",
+    "hint": "Custom proxy URLs use http:// or https://; loopback destinations always connect directly.",
+    "save": "Save and apply",
+    "saving": "Saving…",
+    "saved": "Saved; proxy configuration is being applied.",
+    "saveError": "Save failed",
+    "summary": "Configure DSH network proxy and direct-connect exceptions."
+  }
+}

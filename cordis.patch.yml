@@ -1,0 +1,9 @@
+- insert:
+    - id: network-proxy
+      name: '@h1derone/dsh-network-proxy'
+      config:
+        mode: environment
+        httpProxy: ''
+        httpsProxy: ''
+        allProxy: ''
+        noProxy: ''
